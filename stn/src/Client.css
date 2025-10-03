@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.client > h1 {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    background-color: #FDAD22;
+}
+
+.client > p {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    background-color: white;
+    font-size: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.firstImage {
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.firstImageText > h5 {
+    font-size: 28px;
+    color: #F8AD22;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: 300;
+    margin-left: 15px;
+}
+
+.firstImageText > p {
+    margin-left: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.slide {
+    margin-left: 20px;
+}

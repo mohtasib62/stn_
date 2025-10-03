@@ -1,0 +1,45 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.header {
+    height: 100px;
+    width: 100%;
+    background-color: #0b0036;
+    color: white;
+    font-size: large;
+    position: sticky;
+    display: flex;
+    align-items: center;
+}
+
+.header-nav {
+    justify-content: space-evenly;
+    display: flex;
+}
+
+.logo {
+    height: 60px;
+    width: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 5px;
+}
+
+.headerOption {
+    display: flex;
+    margin-left: 45px;
+    font-size: xx-large;
+}
+
+.headerOption:hover {
+    text-decoration: underline;
+    text-decoration-color: white;
+}
+
+.links {
+    text-decoration: none;
+    color: white;
+}
+

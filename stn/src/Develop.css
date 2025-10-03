@@ -1,0 +1,21 @@
+.maOne {
+    margin-left: 225px;
+    background-color: #041F3B;
+    color: #FDAD22;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    height: 60px;
+    margin-right: 50px;
+    margin-top: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+
+
+}
+
+.maOne > img {
+    margin-left: 100px;
+  }

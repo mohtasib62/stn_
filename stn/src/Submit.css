@@ -1,0 +1,37 @@
+.Submitclass {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FDAD22;
+    color: black;
+    font-size: 38px;
+}
+
+.submitOne {
+    font-size: 20px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+}
+
+.submitTwo {
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.submitThree {
+    font-size: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+    margin-bottom: 40px;   
+}
